@@ -1,0 +1,14 @@
+# Default training arguments used by the main script.
+# This file is a reference only; command-line arguments override these values.
+
+fold=0
+phi=mit_b1
+num_epochs=100
+batch_size=2
+learn_rate=1.5e-5
+learn_rate2=5e-5
+gamma=0.9
+w1=0.2
+w2=0.5
+w3=0.1
+w4=0.2
